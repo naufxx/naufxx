@@ -3,7 +3,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=naufxx&label=Profile%20views&color=0e75b6&style=flat" alt="naufxx" /> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=nauf" alt="nauf" /></a> </p>
+<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=naufxx" alt="nauf" /></a> </p>
 
 - 🌱 I’m currently learning **about JavaScript frameworks, especially ractjs, nodejs, and nextjs**
 
