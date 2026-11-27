@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Naufal</h1>
 <h3 align="center">I'm passionate about software development, especially web development and backend engineering.</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=nauf&label=Profile%20views&color=0e75b6&style=flat" alt="nauf" /> </p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=naufxx&label=Profile%20views&color=0e75b6&style=flat" alt="naufxx" /> </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=nauf" alt="nauf" /></a> </p>
 
